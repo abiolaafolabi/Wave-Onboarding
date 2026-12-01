@@ -257,7 +257,7 @@ body { margin: 0; }
     <div class="center">
       <svg class="markg" viewBox="0 0 192.06 46.05" role="img" aria-label="Wave"><use href="#g-mark"/></svg>
       <h1 id="uTitle">Wave isn’t on iPhone yet</h1>
-      <p class="sub" id="uSub">It’s with a small group of testers right now. Join the waitlist and you’ll be first in when it opens.</p>
+      <p class="sub" id="uSub">Wave is coming soon. Join the waitlist and we’ll email you when it’s ready.</p>
       <div class="col" style="margin-top:26px"><button class="btn" data-go="login">Join the waitlist</button></div>
     </div>
   </section>
@@ -268,14 +268,14 @@ body { margin: 0; }
       <svg class="markg" viewBox="0 0 192.06 46.05" role="img" aria-label="Wave"><use href="#g-mark"/></svg>
       <h1 class="hero">See your moods<br>on a wave.</h1>
       <p class="sub" style="margin:10px 0 0;font-size:15px">A bad moment always feels permanent. On&nbsp;the&nbsp;wave, you see it for what it is: one dip, in a line that keeps moving.</p>
-      <p class="mute" style="margin:14px 0 4px">Get free early access</p>
+      <p class="mute" style="margin:14px 0 4px">Hear when it’s ready</p>
       <form class="col" id="emailForm" novalidate>
         <input type="hidden" name="platform" id="platform" value="iOS">
         <input type="text" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
         <input class="field" id="email" type="email" inputmode="email" autocomplete="email" placeholder="Email address" aria-label="Email address">
         <button class="btn" id="emailGo" type="submit">Join the waitlist</button>
         <p class="fine" id="emailErr" style="color:var(--ink);display:none">Enter a valid email address.</p>
-        <p class="fine"><b style="color:var(--ink);font-weight:500">Join the first 50 Wave beta testers.</b><br><a href="https://abiolaafolabi.github.io/wave-legal/privacy.html">Read our privacy policy</a></p>
+        <p class="fine"><a href="https://abiolaafolabi.github.io/wave-legal/privacy.html">Read our privacy policy</a></p>
       </form>
     </div>
 
@@ -359,7 +359,7 @@ body { margin: 0; }
         <p class="sub" style="color:var(--ink);font-size:17px;line-height:1.5">“Seeing my ups and downs as a wave gave me perspective when I was stressed. I built Wave to keep that perspective close, so I don’t have to think my way back to it every time, and so anyone else who needs it can have it too.”</p>
         <p class="fine">Abiola, founder of Wave. Built with a behavioural scientist; the strategies draw on Stoicism, systems thinking and cognitive reframing.</p>
         <p class="sub" style="color:var(--ink);font-size:19px;margin-top:22px">“Oh, that’s pretty obvious and simple.”</p>
-        <p class="fine" style="margin-top:-8px">A tester, after their first check-in</p>
+        <p class="fine" style="margin-top:-8px">An early user, after their first check-in</p>
       </div>
     </div>
 
@@ -380,7 +380,7 @@ body { margin: 0; }
     <div class="center">
       <svg class="markg" viewBox="0 0 192.06 46.05" role="img" aria-label="Wave"><use href="#g-mark"/></svg>
       <h1 style="margin-top:30px">You’re on the list</h1>
-      <p class="sub">We’ve sent a link to <span id="listedTo" style="color:var(--ink)"></span>. Tap it to confirm your place, and we’ll email you as soon as Wave is ready on <span id="listedPlat">iPhone</span>.</p>
+      <p class="sub">We’ve sent a link to <span id="listedTo" style="color:var(--ink)"></span>. Tap it to confirm your place. We’ll email you when Wave is ready on <span id="listedPlat">iPhone</span>.</p>
       <div class="col" style="margin-top:20px"><button class="btn alt" disabled style="opacity:1;color:var(--soft)">Check your email</button></div>
       <p class="sub" style="margin-top:10px">While you wait, see your moods on a wave 〰️ on Instagram: <a href="https://www.instagram.com/joinwaveapp/" style="color:var(--ink)">@joinwaveapp</a></p>
       <p class="fine" style="margin-top:6px">You can leave the list at any time with the unsubscribe link in our emails.</p>
@@ -434,7 +434,7 @@ body { margin: 0; }
   });
   function setUnavail() {
     $('#uTitle').textContent = 'Wave isn’t on ' + (plat === 'iOS' ? 'iPhone' : plat) + ' yet';
-    $('#uSub').textContent = plat === 'Android' ? 'Android isn’t available yet. Join the waitlist and we’ll email you if that changes.' : 'It’s with a small group of testers right now. Join the waitlist and you’ll be first in when it opens.';
+    $('#uSub').textContent = plat === 'Android' ? 'Android isn’t available yet. Join the waitlist and we’ll email you if that changes.' : 'Wave is coming soon. Join the waitlist and we’ll email you when it’s ready.';
     $('#platform').value = plat; $('#listedPlat').textContent = plat === 'iOS' ? 'iPhone' : 'Android';
   }
   $('#backBtn').addEventListener('click', back);
@@ -542,10 +542,10 @@ body { margin: 0; }
   // questions
   var FAQ = [
     ['What is Wave?', 'Wave shows your moods on a wave, so when a bad moment feels permanent, you can see it isn’t. Slide the wave to where you are, add a line if you like, and pick something to try.'],
-    ['What does it cost?', 'Access is free during the beta. Paid plans are planned for a future release; we’ll explain the options before the beta ends. You won’t be charged automatically.'],
+    ['What does it cost?', 'Wave is free to use.'],
     ['Who is it for?', 'Anyone aged 16 or over who wants to understand their moods better. Wave is a self-awareness tool, not therapy or medical care, and it isn’t an emergency service. If things feel like too much, talk to your GP, or call Samaritans free on 116 123 (UK, any time). If you’re in danger, call 999 or your local emergency number.'],
     ['How does it work?', 'Drag the wave to where you are, tap +, and add a line if you want. Every log sits on your wave, so you can look back and see how things moved, and Wave suggests skills to try for the phase you’re in. Everything is stored on your phone.'],
-    ['When will it come out?', 'We’re testing with a small group now. Join the waitlist and we’ll email you when it’s ready for you.'],
+    ['When will it come out?', 'Join the waitlist and we’ll email you when it’s ready.'],
     ['Why a wave?', 'Because it helps you keep perspective. In the middle of a hard moment it can feel like forever. Seen as a wave, you remember it’s normal, it’s temporary, and it’s part of the ups and downs of life. It also nudges you to think of new ways to approach it.'],
     ['Why two moods?', 'Because life moves between two states: when you feel safe and settled, and when you don’t. Once you know which one you’re in, it’s much clearer what to do next. Wave helps you notice the moment you shift from one to the other.'],
     ['Where is my data kept?', 'What you write stays on your phone. There’s no account and no cloud. The email you give for the waitlist is only used to invite you, and you can leave the list at any time.'],
