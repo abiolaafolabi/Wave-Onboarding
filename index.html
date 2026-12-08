@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Wave</title>
-<meta name="description" content="See your moods on a wave, for when a bad moment feels permanent. Join the waitlist for early access.">
+<meta name="description" content="See your moods on a wave, for when a bad moment feels permanent. Free on iPhone.">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -16,11 +16,11 @@
   --bg: #131313;
   --bg2: #1B1B1C;
   --card: #232324;
-  --ink: #F4F3EF;
-  --soft: #8F8C84;
-  --hair: #2E2D2B;
+  --ink: #EDEDED;
+  --soft: #8E8E8E;
+  --hair: #2E2E2E;
   --accent: #F5463A; /* strong red: product pictures and the one instruction */
-  --btn: #F4F3EF;
+  --btn: #EDEDED;
   --btn-ink: #131313;
   --btn2: #2C2C2D;
   --font: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -28,9 +28,9 @@
   color-scheme: dark;
 }
 @media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) { --bg: #F7F6F4; --bg2: #EFEDE8; --card: #FFFFFF; --ink: #191817; --soft: #6F6C65; --hair: #E2DFD8; --accent: #DE3A24; --btn: #191817; --btn-ink: #F7F6F4; --btn2: #E7E4DD; color-scheme: light; }
+  :root:not([data-theme="dark"]) { --bg: #FFFFFF; --bg2: #F5F6F6; --card: #FFFFFF; --ink: #111111; --soft: #6E7071; --hair: #E5E6E6; --accent: #DE3A24; --btn: #111111; --btn-ink: #FFFFFF; --btn2: #EDEEEE; color-scheme: light; }
 }
-:root[data-theme="light"] { --bg: #F7F6F4; --bg2: #EFEDE8; --card: #FFFFFF; --ink: #191817; --soft: #6F6C65; --hair: #E2DFD8; --accent: #DE3A24; --btn: #191817; --btn-ink: #F7F6F4; --btn2: #E7E4DD; color-scheme: light; }
+:root[data-theme="light"] { --bg: #FFFFFF; --bg2: #F5F6F6; --card: #FFFFFF; --ink: #111111; --soft: #6E7071; --hair: #E5E6E6; --accent: #DE3A24; --btn: #111111; --btn-ink: #FFFFFF; --btn2: #EDEEEE; color-scheme: light; }
 :root[data-btn="red"] { --btn: var(--accent); --btn-ink: #fff; }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -63,7 +63,7 @@ h2 { font-weight: 500; font-size: 26px; line-height: 1.15; letter-spacing: -.02e
 .btn.alt { background: var(--btn2); color: var(--ink); }
 .btn:disabled { opacity: .45; cursor: default; }
 .btn:focus-visible, .rb:focus-visible, .pill:focus-visible, input:focus-visible, .row:focus-visible, .code i:focus-within { outline: 2px solid var(--ink); outline-offset: 3px; }
-.field { height: 52px; border-radius: 999px; border: 1px solid transparent; background: var(--card); color: var(--ink); font: 400 16px var(--font); padding: 0 22px; width: 100%; }
+.field { height: 52px; border-radius: 999px; border: 1px solid var(--hair); background: var(--card); color: var(--ink); font: 400 16px var(--font); padding: 0 22px; width: 100%; }
 .fine { color: var(--soft); font-size: 13px; line-height: 1.45; max-width: 36ch; margin: 0 auto; }
 .fine a { color: var(--ink); text-decoration: underline; text-underline-offset: 2px; }
 .link { color: var(--ink); background: none; border: 0; cursor: pointer; font-size: 15px; text-decoration: underline; text-underline-offset: 2px; padding: 0; }
@@ -130,27 +130,27 @@ details .draft { display: inline-block; font: 400 10px var(--mono); letter-spaci
 .phone { --pw: 300px; position: relative; width: var(--pw); font-size: calc(var(--pw) / 24); margin: 0 auto; border-radius: 3.3em; padding: .55em; background: linear-gradient(150deg, #34343a, #0b0b0c 55%); box-shadow: inset 0 0 0 1px #4a4a50, 0 0 0 1px #0c0c0d, 0 34px 70px rgba(0,0,0,.45); }
 .phone::before { content: ''; position: absolute; left: -.16em; top: 7.5em; width: .2em; height: 3.2em; border-radius: .1em; background: #2a2a2e; box-shadow: 0 4.4em #2a2a2e; }
 .phone::after { content: ''; position: absolute; right: -.16em; top: 9em; width: .2em; height: 5em; border-radius: .1em; background: #2a2a2e; }
-.phone .scr { position: relative; border-radius: 2.8em; overflow: hidden; background: #F7F6F4; color: #1A1A18; aspect-ratio: 9 / 19.3; }
+.phone .scr { position: relative; border-radius: 2.8em; overflow: hidden; background: #F1F2F2; color: #111111; aspect-ratio: 9 / 19.3; }
 .phone .island { position: absolute; z-index: 6; top: 1.1em; left: 50%; width: 6.6em; height: 1.8em; margin-left: -3.3em; border-radius: 1em; background: #050505; }
-.appcard { position: absolute; left: .8em; right: .8em; top: 3.4em; bottom: 9.4em; background: #fff; border: 1px solid #E2DFD8; border-radius: 2em; overflow: hidden; box-shadow: 0 .3em 1.2em rgba(0,0,0,.05); }
+.appcard { position: absolute; left: .8em; right: .8em; top: 3.4em; bottom: 9.4em; background: #fff; border: 1px solid #E2E3E3; border-radius: 2em; overflow: hidden; box-shadow: 0 .3em 1.2em rgba(0,0,0,.05); }
 .appcard svg { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; display: block; }
-.ppill { position: absolute; z-index: 2; left: 1em; top: 1em; display: inline-flex; align-items: center; gap: .5em; border: 1px solid #E2DFD8; background: #F7F6F4; border-radius: 99em; padding: .45em .9em; font: 400 .6em/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: #1A1A18; cursor: pointer; }
-.ppill i { width: .7em; height: .7em; border-radius: 50%; background: #9a978f; }
+.ppill { position: absolute; z-index: 2; left: 1em; top: 1em; display: inline-flex; align-items: center; gap: .5em; border: 1px solid #E2E3E3; background: #FFFFFF; border-radius: 99em; padding: .45em .9em; font: 400 .6em/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: #111111; cursor: pointer; }
+.ppill i { width: .7em; height: .7em; border-radius: 50%; background: #9A9C9D; }
 .ppill.chaos i { background: #DE3A24; }
-.ppop { position: absolute; z-index: 3; left: .9em; right: .9em; top: 3.8em; background: #F7F6F4; border: 1px solid #E2DFD8; border-radius: 1.4em; padding: 1em 1.1em; text-align: left; box-shadow: 0 .6em 1.8em rgba(0,0,0,.12); }
+.ppop { position: absolute; z-index: 3; left: .9em; right: .9em; top: 3.8em; background: #FFFFFF; border: 1px solid #E2E3E3; border-radius: 1.4em; padding: 1em 1.1em; text-align: left; box-shadow: 0 .6em 1.8em rgba(0,0,0,.12); }
 .ppop b { display: block; font-size: 1.15em; font-weight: 600; margin-bottom: .3em; }
-.ppop span { display: block; color: #6F6C65; font-size: .85em; line-height: 1.45; }
-.pcap { position: absolute; left: 0; right: 0; bottom: 12.9em; margin: 0; text-align: center; font: 400 .52em/1.2 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #8a877f; padding: 0 1em; }
-.pplus { position: absolute; left: 50%; bottom: 1.5em; width: 4.2em; height: 4.2em; margin-left: -2.1em; border-radius: 50%; border: 0; background: #1A1A18; color: #F7F6F4; display: grid; place-items: center; cursor: pointer; transition: transform .15s; }
+.ppop span { display: block; color: #6E7071; font-size: .85em; line-height: 1.45; }
+.pcap { position: absolute; left: 0; right: 0; bottom: 12.9em; margin: 0; text-align: center; font: 400 .52em/1.2 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #8A8C8D; padding: 0 1em; }
+.pplus { position: absolute; left: 50%; bottom: 1.5em; width: 4.2em; height: 4.2em; margin-left: -2.1em; border-radius: 50%; border: 0; background: #111111; color: #FFFFFF; display: grid; place-items: center; cursor: pointer; transition: transform .15s; }
 .pplus:active { transform: scale(.92); }
 .pplus svg { width: 1.7em; height: 1.7em; }
-.psheet { position: absolute; z-index: 5; left: 0; right: 0; bottom: 0; top: 24%; background: #F7F6F4; border-radius: 2em 2em 0 0; box-shadow: 0 -1em 3em rgba(0,0,0,.18); padding: 1.3em 1.3em 1.3em; transform: translateY(104%); transition: transform .32s cubic-bezier(.2,.8,.2,1); display: flex; flex-direction: column; gap: 1em; }
+.psheet { position: absolute; z-index: 5; left: 0; right: 0; bottom: 0; top: 24%; background: #FFFFFF; border-radius: 2em 2em 0 0; box-shadow: 0 -1em 3em rgba(0,0,0,.18); padding: 1.3em 1.3em 1.3em; transform: translateY(104%); transition: transform .32s cubic-bezier(.2,.8,.2,1); display: flex; flex-direction: column; gap: 1em; }
 .psheet.on { transform: none; }
-.pshtop { display: flex; align-items: center; gap: .8em; font: 400 .55em/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #8a877f; }
-.pshtop button { width: 2.6em; height: 2.6em; border-radius: 50%; border: 0; background: #E7E4DD; color: #1A1A18; font-size: 1.6em; line-height: 1; cursor: pointer; }
-.psheet textarea { flex: 1; border: 0; background: transparent; resize: none; outline: 0; font: 500 1.25em/1.35 var(--font); color: #1A1A18; }
-.psheet textarea::placeholder { color: #aaa69d; }
-.psave { align-self: flex-end; width: 3.8em; height: 3.8em; border-radius: 50%; border: 0; background: #1A1A18; color: #F7F6F4; display: grid; place-items: center; cursor: pointer; }
+.pshtop { display: flex; align-items: center; gap: .8em; font: 400 .55em/1 var(--mono); letter-spacing: .16em; text-transform: uppercase; color: #8A8C8D; }
+.pshtop button { width: 2.6em; height: 2.6em; border-radius: 50%; border: 0; background: #E9EAEA; color: #111111; font-size: 1.6em; line-height: 1; cursor: pointer; }
+.psheet textarea { flex: 1; border: 0; background: transparent; resize: none; outline: 0; font: 500 1.25em/1.35 var(--font); color: #111111; }
+.psheet textarea::placeholder { color: #B5B7B7; }
+.psave { align-self: flex-end; width: 3.8em; height: 3.8em; border-radius: 50%; border: 0; background: #111111; color: #FFFFFF; display: grid; place-items: center; cursor: pointer; }
 .psave svg { width: 1.6em; height: 1.6em; }
 .demoNote { margin-top: 18px; text-align: center; }
 .phoneWrap { display: grid; justify-items: center; gap: 0; margin-top: 30px; }
@@ -228,58 +228,48 @@ details .draft { display: inline-block; font: 400 10px var(--mono); letter-spaci
 }
 @media (prefers-reduced-motion: reduce) { .screen.on, .sheet .panel { animation: none; } .rot, .dlog, .dsaved, .dplus, .dchk { transition: none; } }
 body { margin: 0; }
+a.btn { display: flex; align-items: center; justify-content: center; text-decoration: none; }
+#s-login .center.home { justify-content: center; padding: 96px 24px 20svh; }
+#androidBox { margin-top: 14px; }
+#androidBox[hidden] { display: none !important; }
+a.btn.hdrjoin { display: none; }
+@media (min-width: 900px) { a.btn.hdrjoin:not([hidden]) { display: flex; margin-left: auto; } }
 </style>
 </head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="g-logo" fill="currentColor"><path fill="currentColor" transform="translate(-53.97 -126.52) scale(1.0)" d="M246.03,136.56c-18.62,7.72-20.75,14.38-33.62,25.66-8.36,7.33-20.76,10.16-29.63-5.4s-24.09-8.35-34.28-1.39c-15.28,10.43-31.68,23.81-49.1,14.41-6.29-3.39-10.8-11.26-13.08-18.83-3.49-11.58-10.42-21.92-32.35-19.01,24.64-13.94,38.99,4.15,43.81,17.42,4.05,11.15,12.59,17.44,23.97,14.46,20.74-5.44,50.52-40.66,65.13-15.22,17.91,31.2,32.82-11.57,59.15-12.1Z"/>  <g fill="currentColor" transform="translate(220.06 0)"><path d="M64.09,0l-13.74,46.35h-8.6l-9.74-35.08-10.34,35.08-8.54.07L0,0h8.07l9.6,37.75L28.08,0h8.54l9.67,37.55L55.96,0h8.14Z"/><path d="M64.66,18.01c1.53-2.85,3.62-5.06,6.27-6.64,2.64-1.58,5.57-2.37,8.77-2.37,2.89,0,5.41.57,7.57,1.7,2.16,1.13,3.88,2.55,5.17,4.23v-5.34h7.67v36.75h-7.67v-5.47c-1.29,1.73-3.05,3.18-5.27,4.33-2.22,1.16-4.76,1.73-7.6,1.73-3.16,0-6.05-.81-8.67-2.43-2.62-1.62-4.7-3.89-6.24-6.8-1.53-2.91-2.3-6.21-2.3-9.9s.77-6.96,2.3-9.8ZM90.87,21.34c-1.04-1.87-2.41-3.29-4.1-4.27-1.69-.98-3.51-1.47-5.47-1.47s-3.78.48-5.47,1.43c-1.69.96-3.06,2.36-4.1,4.2-1.04,1.85-1.57,4.04-1.57,6.57s.52,4.76,1.57,6.67c1.04,1.91,2.42,3.37,4.14,4.37,1.71,1,3.52,1.5,5.44,1.5s3.78-.49,5.47-1.47c1.69-.98,3.06-2.41,4.1-4.3,1.04-1.89,1.57-4.1,1.57-6.64s-.52-4.74-1.57-6.6Z"/><path d="M122.85,39.55l10.4-29.95h8.07l-14.01,36.75h-9.07l-13.94-36.75h8.14l10.4,29.95Z"/><path d="M177.67,30.81h-28.08c.22,2.93,1.31,5.29,3.27,7.07,1.96,1.78,4.36,2.67,7.2,2.67,4.09,0,6.98-1.71,8.67-5.14h8.2c-1.11,3.38-3.12,6.15-6.04,8.3-2.91,2.16-6.53,3.23-10.84,3.23-3.51,0-6.66-.79-9.44-2.37-2.78-1.58-4.96-3.8-6.54-6.67-1.58-2.87-2.37-6.19-2.37-9.97s.77-7.1,2.3-9.97c1.53-2.87,3.69-5.08,6.47-6.64,2.78-1.56,5.97-2.33,9.57-2.33s6.56.76,9.27,2.27c2.71,1.51,4.82,3.63,6.34,6.37,1.51,2.73,2.27,5.88,2.27,9.44,0,1.38-.09,2.62-.27,3.73ZM170,24.68c-.04-2.8-1.04-5.05-3-6.74-1.96-1.69-4.38-2.53-7.27-2.53-2.62,0-4.87.83-6.74,2.5s-2.98,3.92-3.33,6.77h20.34Z"/></g></g><g id="g-mark" fill="currentColor"><path fill="currentColor" transform="translate(0 0) translate(-53.97 -126.97)" d="M246.03,136.56c-18.62,7.72-20.75,14.38-33.62,25.66-8.36,7.33-20.76,10.16-29.63-5.4s-24.09-8.35-34.28-1.39c-15.28,10.43-31.68,23.81-49.1,14.41-6.29-3.39-10.8-11.26-13.08-18.83-3.49-11.58-10.42-21.92-32.35-19.01,24.64-13.94,38.99,4.15,43.81,17.42,4.05,11.15,12.59,17.44,23.97,14.46,20.74-5.44,50.52-40.66,65.13-15.22,17.91,31.2,32.82-11.57,59.15-12.1Z"/></g><g id="g-word" fill="currentColor"><path d="M64.09,0l-13.74,46.35h-8.6l-9.74-35.08-10.34,35.08-8.54.07L0,0h8.07l9.6,37.75L28.08,0h8.54l9.67,37.55L55.96,0h8.14Z"/><path d="M64.66,18.01c1.53-2.85,3.62-5.06,6.27-6.64,2.64-1.58,5.57-2.37,8.77-2.37,2.89,0,5.41.57,7.57,1.7,2.16,1.13,3.88,2.55,5.17,4.23v-5.34h7.67v36.75h-7.67v-5.47c-1.29,1.73-3.05,3.18-5.27,4.33-2.22,1.16-4.76,1.73-7.6,1.73-3.16,0-6.05-.81-8.67-2.43-2.62-1.62-4.7-3.89-6.24-6.8-1.53-2.91-2.3-6.21-2.3-9.9s.77-6.96,2.3-9.8ZM90.87,21.34c-1.04-1.87-2.41-3.29-4.1-4.27-1.69-.98-3.51-1.47-5.47-1.47s-3.78.48-5.47,1.43c-1.69.96-3.06,2.36-4.1,4.2-1.04,1.85-1.57,4.04-1.57,6.57s.52,4.76,1.57,6.67c1.04,1.91,2.42,3.37,4.14,4.37,1.71,1,3.52,1.5,5.44,1.5s3.78-.49,5.47-1.47c1.69-.98,3.06-2.41,4.1-4.3,1.04-1.89,1.57-4.1,1.57-6.64s-.52-4.74-1.57-6.6Z"/><path d="M122.85,39.55l10.4-29.95h8.07l-14.01,36.75h-9.07l-13.94-36.75h8.14l10.4,29.95Z"/><path d="M177.67,30.81h-28.08c.22,2.93,1.31,5.29,3.27,7.07,1.96,1.78,4.36,2.67,7.2,2.67,4.09,0,6.98-1.71,8.67-5.14h8.2c-1.11,3.38-3.12,6.15-6.04,8.3-2.91,2.16-6.53,3.23-10.84,3.23-3.51,0-6.66-.79-9.44-2.37-2.78-1.58-4.96-3.8-6.54-6.67-1.58-2.87-2.37-6.19-2.37-9.97s.77-7.1,2.3-9.97c1.53-2.87,3.69-5.08,6.47-6.64,2.78-1.56,5.97-2.33,9.57-2.33s6.56.76,9.27,2.27c2.71,1.51,4.82,3.63,6.34,6.37,1.51,2.73,2.27,5.88,2.27,9.44,0,1.38-.09,2.62-.27,3.73ZM170,24.68c-.04-2.8-1.04-5.05-3-6.74-1.96-1.69-4.38-2.53-7.27-2.53-2.62,0-4.87.83-6.74,2.5s-2.98,3.92-3.33,6.77h20.34Z"/></g></defs></svg>
 <header class="top">
   <div class="brand" id="brand" aria-label="Wave"><svg class="brandlogo" viewBox="0 0 398 46.95" role="img"><use href="#g-logo"/></svg></div>
-  <button class="btn hdrjoin" id="hdrJoin" hidden>Join the waitlist</button>
+  <a class="btn hdrjoin" id="hdrJoin" href="https://apps.apple.com/gb/app/wave-mood-tracker/id6830609268" hidden>Open on iOS</a>
   <button class="rb" id="menuBtn" aria-label="Settings" hidden><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r=".6"/><circle cx="12" cy="12" r=".6"/><circle cx="19" cy="12" r=".6"/></svg></button>
 </header>
 <button class="rb back" id="backBtn" aria-label="Back" hidden><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
 
 <main>
-  <!-- 1. Where to open it -->
-  <section class="screen on" id="s-access">
-    <div class="center">
+  <!-- One page: choose at the top, scroll for the rest -->
+  <section class="screen on" id="s-login">
+    <div class="center home">
       <svg class="logofull" viewBox="0 0 192.06 46.05" role="img" aria-label="Wave"><use href="#g-mark"/></svg>
       <h2 style="margin-top:18px">See your moods<br>on a wave.</h2>
       <div class="col narrow" style="margin-top:34px">
-        <button class="btn" data-go="unavail" data-plat="iOS">Open on iOS</button>
-        <button class="btn alt" data-go="unavail" data-plat="Android">Open on Android</button>
+        <a class="btn" href="https://apps.apple.com/gb/app/wave-mood-tracker/id6830609268">Open on iOS</a>
+        <button class="btn alt" id="androidBtn" type="button" aria-expanded="false" aria-controls="androidBox">Open on Android</button>
       </div>
-    </div>
-  </section>
-
-  <!-- 2. Not there yet -->
-  <section class="screen" id="s-unavail">
-    <div class="center">
-      <svg class="markg" viewBox="0 0 192.06 46.05" role="img" aria-label="Wave"><use href="#g-mark"/></svg>
-      <h1 id="uTitle">Wave isn’t on iPhone yet</h1>
-      <p class="sub" id="uSub">Wave is coming soon. Join the waitlist and we’ll email you when it’s ready.</p>
-      <div class="col" style="margin-top:26px"><button class="btn" data-go="login">Join the waitlist</button></div>
-    </div>
-  </section>
-
-  <!-- 3. Log in or create (email) + the story below -->
-  <section class="screen" id="s-login">
-    <div class="center" style="min-height:100svh">
-      <svg class="markg" viewBox="0 0 192.06 46.05" role="img" aria-label="Wave"><use href="#g-mark"/></svg>
-      <h1 class="hero">See your moods<br>on a wave.</h1>
-      <p class="sub" style="margin:10px 0 0;font-size:15px">A bad moment always feels permanent. On&nbsp;the&nbsp;wave, you see it for what it is: one dip, in a line that keeps moving.</p>
-      <p class="mute" style="margin:14px 0 4px">Hear when it’s ready</p>
-      <form class="col" id="emailForm" novalidate>
-        <input type="hidden" name="platform" id="platform" value="iOS">
-        <input type="text" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
-        <input class="field" id="email" type="email" inputmode="email" autocomplete="email" placeholder="Email address" aria-label="Email address">
-        <button class="btn" id="emailGo" type="submit">Join the waitlist</button>
-        <p class="fine" id="emailErr" style="color:var(--ink);display:none">Enter a valid email address.</p>
-        <p class="fine"><a href="https://abiolaafolabi.github.io/wave-legal/privacy.html">Read our privacy policy</a></p>
-      </form>
+      <div id="androidBox" class="col" hidden>
+        <p class="sub" style="margin:6px auto 0;font-size:15px">Not on Android yet. Leave your email and we’ll tell you if that changes.</p>
+        <form class="col" id="emailForm" novalidate style="width:100%">
+          <input type="hidden" name="platform" id="platform" value="Android">
+          <input type="text" id="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+          <input class="field" id="email" type="email" inputmode="email" autocomplete="email" placeholder="Email address" aria-label="Email address">
+          <button class="btn" id="emailGo" type="submit">Tell me</button>
+          <p class="fine" id="emailErr" style="color:var(--ink);display:none">Enter a valid email address.</p>
+          <p class="fine"><a href="https://abiolaafolabi.github.io/wave-legal/privacy.html">Read our privacy policy</a></p>
+        </form>
+      </div>
     </div>
 
     <div class="story" id="story">
+      <div class="sec" style="padding-bottom:0"><p class="sub" style="color:var(--ink);font-size:19px">A bad moment always feels permanent. On&nbsp;the&nbsp;wave, you see it for what it is: one dip, in a line that keeps moving.</p></div>
       <div class="sec">
         <h2>It’s late, and you’re still replaying it.</h2>
         <p class="sub">Someone said something at work. You’ve read it three different ways. You’ve already called a friend to vent about it.</p>
@@ -295,7 +285,7 @@ body { margin: 0; }
           <div class="scr">
             <div class="appcard">
               <button class="ppill" id="pPill" type="button" aria-expanded="false" aria-controls="pPop"><i></i><span id="pName">Order</span></button>
-              <svg id="pSvg" viewBox="0 0 213 368" fill="none" role="img" aria-label="A wave you can drag sideways"><path id="pPath" d="" stroke="#1A1A18" stroke-width="2.2" stroke-linecap="round"/><g id="pLogs"></g><line x1="106.5" y1="0" x2="106.5" y2="368" stroke="#DE3A24" stroke-width="1.2" opacity=".75"/><circle id="pDot" cx="106.5" cy="184" r="5" fill="#DE3A24"/></svg>
+              <svg id="pSvg" viewBox="0 0 213 368" fill="none" role="img" aria-label="A wave you can drag sideways"><path id="pPath" d="" stroke="#111111" stroke-width="2.2" stroke-linecap="round"/><g id="pLogs"></g><line x1="106.5" y1="0" x2="106.5" y2="368" stroke="#DE3A24" stroke-width="1.2" opacity=".75"/><circle id="pDot" cx="106.5" cy="184" r="5" fill="#DE3A24"/></svg>
               <div class="ppop" id="pPop" hidden><b id="pPopT">Order</b><span id="pPopB"></span></div>
             </div>
             <p class="pcap" id="pCap">Drag to where you are right now</p>
@@ -339,7 +329,7 @@ body { margin: 0; }
       </div>
       <div class="sec">
         <h2>What you write never leaves your phone</h2>
-        <p class="sub">No account, no cloud. Your waitlist email is only used to invite you.</p>
+        <p class="sub">No account, no cloud.</p>
         <div class="vis card" style="display:flex;gap:14px;align-items:center">
           <div style="width:46px;height:46px;border-radius:14px;background:var(--btn2);display:grid;place-items:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div>
           <div><div style="font-weight:600">On this device only</div><div style="color:var(--soft);font-size:14px;margin-top:2px">Logs, photos and voice notes</div></div>
@@ -369,8 +359,9 @@ body { margin: 0; }
     </div>
     <div class="final">
       <h2>Next time it feels permanent, check the wave.</h2>
-      <button class="btn" id="toTop">Join the waitlist</button>
-      <p class="fine">Free early access on iPhone. No account. What you write never leaves your phone.</p>
+      <a class="btn" href="https://apps.apple.com/gb/app/wave-mood-tracker/id6830609268">Open on iOS</a>
+      <button class="link" id="toTop" type="button">On Android?</button>
+      <p class="fine">Free on iPhone. No account. What you write never leaves your phone.</p>
     </div>
     <div class="foot"><div>© Wave 2026</div><nav><a href="https://abiolaafolabi.github.io/wave-legal/privacy.html">Privacy Policy</a><a href="https://abiolaafolabi.github.io/wave-legal/terms.html">Terms</a><a href="https://abiolaafolabi.github.io/wave-legal/disclaimer.html">Disclaimer</a><a href="mailto:joinwaveapp@gmail.com">Contact</a></nav></div>
   </section>
@@ -380,7 +371,7 @@ body { margin: 0; }
     <div class="center">
       <svg class="markg" viewBox="0 0 192.06 46.05" role="img" aria-label="Wave"><use href="#g-mark"/></svg>
       <h1 style="margin-top:30px">You’re on the list</h1>
-      <p class="sub">We’ve sent a link to <span id="listedTo" style="color:var(--ink)"></span>. Tap it to confirm your place. We’ll email you when Wave is ready on <span id="listedPlat">iPhone</span>.</p>
+      <p class="sub">We’ve sent a link to <span id="listedTo" style="color:var(--ink)"></span>. Tap it to confirm. We’ll tell you if Wave comes to <span id="listedPlat">Android</span>.</p>
       <div class="col" style="margin-top:20px"><button class="btn alt" disabled style="opacity:1;color:var(--soft)">Check your email</button></div>
       <p class="sub" style="margin-top:10px">While you wait, see your moods on a wave 〰️ on Instagram: <a href="https://www.instagram.com/joinwaveapp/" style="color:var(--ink)">@joinwaveapp</a></p>
       <p class="fine" style="margin-top:6px">You can leave the list at any time with the unsubscribe link in our emails.</p>
@@ -399,45 +390,33 @@ body { margin: 0; }
     <div class="row" style="border-bottom:0;cursor:default"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><div style="flex:1"><b>Leave the list</b><span>Use the unsubscribe link at the bottom of any email from us.</span></div></div>
   </div>
 </div>
-<button class="pill floatlearn" id="learn" hidden>Learn more <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
+<button class="pill floatlearn" id="learn" hidden>See how it works <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
 (function () {
   var $ = function (s) { return document.querySelector(s); };
-  var screens = ['access', 'unavail', 'login', 'listed'];
+  var screens = ['login', 'listed'];
   var ENDPOINT = 'https://assets.mailerlite.com/jsonp/2729227/forms/201894965369898572/subscribe', KEY = 'wave.waitlist';
-  var cur = 'access', hist = [], email = '', plat = /Android/i.test(navigator.userAgent) ? 'Android' : 'iOS';
+  var cur = 'login', hist = [], email = '', plat = /Android/i.test(navigator.userAgent) ? 'Android' : 'iOS';
   var root = document.documentElement;
 
   function show(name, push) {
     if (push !== false && cur !== name) hist.push(cur);
     cur = name;
     screens.forEach(function (n) { $('#s-' + n).classList.toggle('on', n === name); });
-    $('#backBtn').hidden = name !== 'unavail';
+    $('#backBtn').hidden = true;
     $('#menuBtn').hidden = name !== 'listed';
     $('#hdrJoin').hidden = name !== 'login';
-    $('#brand').style.visibility = (name === 'login' || name === 'listed') ? 'visible' : 'hidden';
+    $('#brand').style.visibility = name === 'listed' ? 'visible' : 'hidden';
     window.scrollTo(0, 0); learnFade();
     try { sessionStorage.setItem('wave.view', JSON.stringify({ screen: name, plat: plat })); } catch (x) {}
   }
   function back() { var p = hist.pop(); if (p) show(p, false); }
 
-  // chooser + generic navigation
-  document.addEventListener('click', function (e) {
-    var b = e.target.closest('[data-go]'); if (!b) return;
-    e.preventDefault();
-    var g = b.getAttribute('data-go');
-    if (b.getAttribute('data-plat')) { plat = b.getAttribute('data-plat'); setUnavail(); }
-    if (g === 'story') { show('login'); setTimeout(function () { $('#story').scrollIntoView({ behavior: 'smooth' }); }, 60); return; }
-    show(g);
-  });
-  function setUnavail() {
-    $('#uTitle').textContent = 'Wave isn’t on ' + (plat === 'iOS' ? 'iPhone' : plat) + ' yet';
-    $('#uSub').textContent = plat === 'Android' ? 'Android isn’t available yet. Join the waitlist and we’ll email you if that changes.' : 'Wave is coming soon. Join the waitlist and we’ll email you when it’s ready.';
-    $('#platform').value = plat; $('#listedPlat').textContent = plat === 'iOS' ? 'iPhone' : 'Android';
-  }
-  $('#backBtn').addEventListener('click', back);
+  // Android opens the email box right here; nothing says "no" and sends people away
+  function android(open) { $('#androidBox').hidden = !open; $('#androidBtn').setAttribute('aria-expanded', String(open)); if (open) setTimeout(function () { $('#email').focus({ preventScroll: true }); $('#androidBox').scrollIntoView({ behavior: 'smooth', block: 'center' }); }, 40); }
+  $('#androidBtn').addEventListener('click', function () { android($('#androidBox').hidden); });
 
   // email -> MailerLite (they send the confirmation link and hold the list)
   function emailError(msg) { var e = $('#emailErr'); e.textContent = msg; e.style.display = 'block'; }
@@ -456,11 +435,10 @@ body { margin: 0; }
       var m = j && j.errors && j.errors.fields && j.errors.fields.email && j.errors.fields.email[0];
       emailError(m || 'That didn’t go through. Please check the address and try again.');
     }).catch(function () { emailError('We couldn’t reach the list just now. Please try again in a moment.'); })
-      .then(function () { btn.disabled = false; btn.textContent = 'Join the waitlist'; });
+      .then(function () { btn.disabled = false; btn.textContent = 'Tell me'; });
   });
-  $('#hdrJoin').addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); setTimeout(function () { $('#email').focus({ preventScroll: true }); }, 350); });
   $('#learn').addEventListener('click', function () { $('#story').scrollIntoView({ behavior: 'smooth' }); });
-  $('#toTop').addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); setTimeout(function () { $('#email').focus({ preventScroll: true }); }, 400); });
+  $('#toTop').addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); setTimeout(function () { android(true); }, 450); });
 
   function toast(msg) { var t = $('#toast'); t.textContent = msg; t.style.display = 'block'; clearTimeout(toast.t); toast.t = setTimeout(function () { t.style.display = 'none'; }, 2400); }
 
@@ -468,7 +446,7 @@ body { margin: 0; }
   function sheet(on) { $('#sheet').classList.toggle('on', on); }
   $('#menuBtn').addEventListener('click', function () { sheet(true); });
   $('#scrim').addEventListener('click', function () { sheet(false); });
-  $('#again').addEventListener('click', function () { try { localStorage.removeItem(KEY); } catch (x) {} sheet(false); email = ''; $('#email').value = ''; hist = []; show('access'); });
+  $('#again').addEventListener('click', function () { try { localStorage.removeItem(KEY); } catch (x) {} sheet(false); email = ''; $('#email').value = ''; hist = []; show('login'); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') sheet(false); });
 
   // floating "Learn more": only on the email page, fades as you scroll
@@ -486,7 +464,7 @@ body { margin: 0; }
       for (i = 0; i <= 90; i++) { x = W * i / 90; ph = th + (x - W / 2) / W * TAU; d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y(ph).toFixed(1) + ' '; }
       $('#pPath').setAttribute('d', d); $('#pDot').setAttribute('cy', y(th).toFixed(1));
       var g = '';
-      logs.forEach(function (l) { var lx = W / 2 + (l.t - th) * W / TAU; if (lx > 4 && lx < W - 4) g += '<circle cx="' + lx.toFixed(1) + '" cy="' + y(l.t).toFixed(1) + '" r="5.4" fill="#fff" stroke="#1A1A18" stroke-width="2"/>'; });
+      logs.forEach(function (l) { var lx = W / 2 + (l.t - th) * W / TAU; if (lx > 4 && lx < W - 4) g += '<circle cx="' + lx.toFixed(1) + '" cy="' + y(l.t).toFixed(1) + '" r="5.4" fill="#fff" stroke="#111111" stroke-width="2"/>'; });
       $('#pLogs').innerHTML = g;
       var ph2 = Math.sin(th) >= 0 ? 'Order' : 'Chaos';
       $('#pName').textContent = ph2; $('#pPopT').textContent = ph2; $('#pPopB').textContent = COPY[ph2];
@@ -545,25 +523,18 @@ body { margin: 0; }
     ['What does it cost?', 'Wave is free to use.'],
     ['Who is it for?', 'Anyone aged 16 or over who wants to understand their moods better. Wave is a self-awareness tool, not therapy or medical care, and it isn’t an emergency service. If things feel like too much, talk to your GP, or call Samaritans free on 116 123 (UK, any time). If you’re in danger, call 999 or your local emergency number.'],
     ['How does it work?', 'Drag the wave to where you are, tap +, and add a line if you want. Every log sits on your wave, so you can look back and see how things moved, and Wave suggests skills to try for the phase you’re in. Everything is stored on your phone.'],
-    ['When will it come out?', 'Join the waitlist and we’ll email you when it’s ready.'],
+    ['Where can I get it?', 'Wave is on the App Store for iPhone, and it’s free.'],
     ['Why a wave?', 'Because it helps you keep perspective. In the middle of a hard moment it can feel like forever. Seen as a wave, you remember it’s normal, it’s temporary, and it’s part of the ups and downs of life. It also nudges you to think of new ways to approach it.'],
     ['Why two moods?', 'Because life moves between two states: when you feel safe and settled, and when you don’t. Once you know which one you’re in, it’s much clearer what to do next. Wave helps you notice the moment you shift from one to the other.'],
-    ['Where is my data kept?', 'What you write stays on your phone. There’s no account and no cloud. The email you give for the waitlist is only used to invite you, and you can leave the list at any time.'],
-    ['Is it on Android?', 'iPhone first. Android isn’t available yet: join the waitlist, choose Android, and we’ll email you if that changes.']
+    ['Where is my data kept?', 'What you write stays on your phone. There’s no account and no cloud. If you leave your email for Android, it’s only used to tell you about Wave, and you can leave the list at any time.'],
+    ['Is it on Android?', 'Not yet. Wave is on iPhone only. Tap “Open on Android” at the top to leave your email, and we’ll tell you if that changes.']
   ];
   var fh = ''; FAQ.forEach(function (q) { fh += '<details><summary>' + q[0] + '</summary><p>' + q[1] + (q[2] ? '<span class="sign">' + q[2] + '</span>' : '') + '</p></details>'; });
   $('#faqList').innerHTML = fh;
 
-  var saved = null, view = null;
-  try { saved = JSON.parse(localStorage.getItem(KEY) || 'null'); view = JSON.parse(sessionStorage.getItem('wave.view') || 'null'); } catch (x) {}
-  show('access', false);
-  if (saved && saved.email) listedFor(saved.email, saved.platform);
-  else if (view && (view.screen === 'unavail' || view.screen === 'login')) {
-    // came back from the privacy or terms page: pick up where they were
-    plat = view.plat || plat; setUnavail(); hist = ['access']; show(view.screen, false);
-    var y = 0; try { y = parseInt(sessionStorage.getItem('wave.scroll') || '0', 10) || 0; } catch (x) {}
-    if (view.screen === 'login' && y) setTimeout(function () { window.scrollTo(0, y); learnFade(); }, 60);
-  }
+  var y = 0; try { y = parseInt(sessionStorage.getItem('wave.scroll') || '0', 10) || 0; } catch (x) {}
+  show('login', false);
+  if (y) setTimeout(function () { window.scrollTo(0, y); learnFade(); }, 60);
   window.addEventListener('pagehide', function () { try { sessionStorage.setItem('wave.scroll', String(window.scrollY)); } catch (x) {} });
 })();
 </script>
